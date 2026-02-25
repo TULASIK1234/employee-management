@@ -33,6 +33,7 @@ public class EmployeeService {
         existing.setEmail(employee.getEmail());
         existing.setDepartment(employee.getDepartment());
         existing.setSalary(employee.getSalary());
+        existing.setPhonenumber(employee.getPhonenumber());
         return repository.save(existing);
     }
 

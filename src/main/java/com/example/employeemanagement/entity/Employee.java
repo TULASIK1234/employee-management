@@ -14,14 +14,16 @@ public class Employee {
     private String email;
     private String department;
     private double salary;
+    private String phonenumber;
 
     public Employee() {}
 
-    public Employee(String name, String email, String department, double salary) {
+    public Employee(String name, String email, String department, double salary, String phonenumber) {
         this.name = name;
         this.email = email;
         this.department = department;
         this.salary = salary;
+        this.phonenumber = phonenumber;
     }
 
     public Long getId() { return id; }
@@ -38,4 +40,8 @@ public class Employee {
 
     public double getSalary() { return salary; }
     public void setSalary(double salary) { this.salary = salary; }
+    
+    public String getPhonenumber() { return phonenumber; }
+    public void setPhonenumber(String phonenumber) { this.phonenumber = phonenumber; }    
+    
 }
